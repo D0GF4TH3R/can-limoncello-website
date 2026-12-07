@@ -252,7 +252,7 @@
     if (container.nextElementSibling && container.nextElementSibling.classList.contains('cl-shipping-note')) return;
     var note = doc.createElement('p');
     note.className = 'cl-shipping-note';
-    note.textContent = 'Gastro price from 6 bottles: CHF 28 per bottle + free shipping';
+    note.textContent = 'For well-stocked bars: from 6 bottles CHF 28 per bottle + free shipping';
     note.style.cssText = 'font-family:Poppins,sans-serif;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#B08F45;margin:14px 0 0;text-align:left;';
     container.insertAdjacentElement('afterend', note);
     var li = container.closest('.shopify-buy__cart-item');
