@@ -128,7 +128,18 @@ window.addEventListener('pageshow', function (event) {
   .s-foot a:hover{color:var(--gold)}
 
   /* ---------- HANDY: zentriert wie eine Etikette, mehr Luft ---------- */
+  /* ---------- GRÜNDER — unter dem Produkt: Text + Foto ---------- */
+  .s-founders{max-width:1180px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) clamp(1.2rem,5vw,3rem) clamp(3.5rem,8vw,6rem);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(1.5rem,6vw,5rem);align-items:center}
+  .s-founders .f-kicker{font-size:.62rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .s-founders h2{margin-top:.7rem;font-family:var(--serif);font-weight:300;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.25;letter-spacing:.06em;text-transform:uppercase}
+  .s-founders p.f-text{margin-top:1.1rem;font-size:.86rem;line-height:1.8;color:var(--ink-soft)}
+  .s-founders figure{margin:0}
+  .s-founders figure img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+
   @media(max-width:820px){
+    .s-founders{grid-template-columns:1fr;gap:1.4rem;padding-top:2.6rem}
+    .s-founders figure{order:-1}
+    .s-founders .f-copy{max-width:360px;margin:0 auto;text-align:center}
     .s-head{height:64px}
     .s-main{grid-template-columns:1fr;gap:1.3rem;padding-top:1.4rem;padding-bottom:3rem}
     .s-photo img{max-height:46vh}
@@ -190,6 +201,19 @@ window.addEventListener('pageshow', function (event) {
     </ul>
   </div>
 </main>
+
+<!-- GRÜNDER -->
+<section class="s-founders" aria-labelledby="foundersTitle">
+  <div class="f-copy">
+    <p class="f-kicker">The founders</p>
+    <h2 id="foundersTitle">Richard Ossen &amp; Daniel&nbsp;Lagnaux</h2>
+    <p class="f-text">Two friends from Zurich with a shared love for Ibiza. One spends his days between a pre-seed consultancy and an IT staffing firm, the other builds self-driving bikes at ETH — neither had ever made a drink.</p>
+    <p class="f-text">But they kept coming back to the same place: the cliffs above Cala d’Hort, facing Es Vedrà, on more evenings than they can count. To share that magic with their friends at home, they captured it in a bottle — lemons from Ibiza, slowly matured in Switzerland.</p>
+  </div>
+  <figure>
+    <img src="assets/img/web/founders.webp" width="1400" height="934" loading="lazy" alt="Richard Ossen and Daniel Lagnaux with a bottle of Can Limoncello in a garden">
+  </figure>
+</section>
 
 <div class="s-foot" role="contentinfo">
   <p class="f-links"><a href="https://www.instagram.com/canlimoncello" target="_blank" rel="noopener">Instagram</a><a href="impressum.html">Imprint</a><a href="datenschutz.html">Privacy</a></p>
